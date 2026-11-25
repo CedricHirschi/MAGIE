@@ -23,6 +23,7 @@ path = [
     "hw/baseboard/MAGIE_baseboard.kicad_pcb",
     "hw/pulser_frontend/MAGIE_pulser_frontend.kicad_pcb",
     "hw/pulser_interface_tester/MAGIE_pulser_interface_tester.kicad_pcb",
+    "hw/pulser_interposer/MAGIE_pulser_interposer.kicad_pcb",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = [

@@ -1,0 +1,176 @@
+(version 1)
+# Impedance-controlled routing for JLC06161H-3313 6-layer stackup (finished ~1.57 mm)
+# L1 F.Cu SIG | L2 In1 GND | L3 In2 SIG | L4 In3 GND | L5 In4 GND | L6 B.Cu SIG
+# Widths rounded from JLC impedance calculator: outer 100R diff 0.1191/0.1999 -> 0.12/0.2,
+# inner (In2, refs In1/In3) 100R diff 0.1100/0.1999 -> 0.11/0.2, outer 50R SE 0.1509 -> 0.15.
+# Inner 50R SE 0.14 is a 2D field-solver estimate (not in the JLC table): confirm with JLC before ordering.
+
+(rule "DIFF100 outer"
+    (layer outer)
+    (condition "A.hasNetclass('DIFF100')")
+    (constraint track_width (min 0.1mm) (opt 0.12mm) (max 0.13mm))
+    (constraint diff_pair_gap (min 0.15mm) (opt 0.2mm) (max 0.25mm))
+    (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "DIFF100 inner In2"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('DIFF100')")
+    (constraint track_width (min 0.1mm) (opt 0.11mm) (max 0.12mm))
+    (constraint diff_pair_gap (min 0.15mm) (opt 0.2mm) (max 0.25mm))
+    (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "SE50 outer"
+    (layer outer)
+    (condition "A.hasNetclass('SE50')")
+    (constraint track_width (min 0.12mm) (opt 0.15mm) (max 0.17mm)))
+
+(rule "SE50 inner In2"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('SE50')")
+    (constraint track_width (min 0.12mm) (opt 0.14mm) (max 0.16mm)))
+
+(rule "No impedance routing on plane layers"
+    (layer "In1.Cu")
+    (condition "A.Type == 'track' && (A.hasNetclass('DIFF100') || A.hasNetclass('SE50'))")
+    (constraint disallow track))
+
+(rule "No impedance routing on plane layers In3/In4"
+    (condition "A.Type == 'track' && (A.hasNetclass('DIFF100') || A.hasNetclass('SE50')) && (A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')")
+    (constraint disallow track))
+
+# ---- Inner SE 50R on In2: field-solver estimate 0.14 mm (0.15 mm -> ~48 R).
+
+# ---- Via antipads (plane clearance) for impedance-controlled vias.
+# Coax estimate for a 0.2 mm barrel in er~4.2: Z = 29.3*ln(D/0.2).
+# 50R would need D = 1.1 mm, 100R diff (pitch 0.55-0.8) > 1.2 mm; capped at 0.8 mm as specified:
+# SE ~41 R, diff pair ~80-85 R (2D field solver). Electrically ~10 ps long, acceptable at 1.6 Gb/s.
+# Inner planes: unused via pads removed, knockout measured from the hole: 0.1 + 0.3 = 0.4 mm radius.
+(rule "HS via antipad planes"
+    (layer inner)
+    (condition "A.Type == 'Via' && (A.hasNetclass('SE50') || A.hasNetclass('DIFF100')) && B.Type == 'Zone'")
+    (constraint clearance (min 0.3mm))
+    (constraint hole_clearance (min 0.3mm)))
+
+# Outer layers: 0.35 mm pad, 0.225 mm gap -> 0.8 mm antipad to any GND pour.
+(rule "HS via antipad outer"
+    (layer outer)
+    (condition "A.Type == 'Via' && (A.hasNetclass('SE50') || A.hasNetclass('DIFF100')) && B.Type == 'Zone'")
+    (constraint clearance (min 0.225mm)))
+
+# Impedance-controlled vias: 0.2 mm drill, 0.35 mm pad.
+(rule "HS via size"
+    (condition "A.Type == 'Via' && (A.hasNetclass('SE50') || A.hasNetclass('DIFF100'))")
+    (constraint hole_size (min 0.2mm) (max 0.2mm))
+    (constraint via_diameter (min 0.35mm) (max 0.35mm)))
+
+# ---- Differential-pair pin escapes.
+# Inside the 'DP_ESCAPE' rule areas the pair spacing is set by the pad / via pitch, not by routing:
+# J19 card edge (1 mm), 0R CSI/JESD bridges (1 mm), DS90 outputs (0.5 mm), J14 SEAM (1.27 mm),
+# CSI test headers (2.54 mm), separate U.FL connectors, and short length-tuning loops at via pairs.
+# Only the maximum coupled gap is relaxed there; width, clearance and the gap everywhere else stay as above.
+(rule "DIFF100 pin escape"
+    (condition "A.hasNetclass('DIFF100') && A.intersectsArea('DP_ESCAPE')")
+    (constraint diff_pair_gap (min 0.15mm) (max 6mm)))
+
+# ---- Differential-pair uncoupled-length budgets.
+# KiCad counts as uncoupled every P/N section that is not exactly parallel at the gap, and also every coupled section
+# whose ends touch a pad or via (even of the pair itself), so pad entries at the 0R bridges, card-edge fingers,
+# via pairs, 2.54 mm header fan-outs and the separate ADC_CLK U.FLs read as uncoupled although the geometry is set
+# by the pin pitch. Pairs with such escapes get 3 mm + their measured escape length (review/scripts/
+# dp_uncoupled_budget.py); the routed channel keeps the 3 mm limit. Per pair, not per area: an area that catches
+# only one side of a pair splits it and makes both halves read uncoupled.
+(rule "DIFF100 escape budget 5.5 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/HPA.11_?')")
+    (constraint diff_pair_uncoupled (max 5.5mm)))
+(rule "DIFF100 escape budget 6 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/HPA.08_?' || A.NetName == '/MAGIE_interface/HPA.09_?')")
+    (constraint diff_pair_uncoupled (max 6mm)))
+(rule "DIFF100 escape budget 6.5 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/F0.AFE0.CH_8_15?')")
+    (constraint diff_pair_uncoupled (max 6.5mm)))
+(rule "DIFF100 escape budget 7.5 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/FE0.ADC_CLK.?' || A.NetName == '/FPGA_REFCLK.?')")
+    (constraint diff_pair_uncoupled (max 7.5mm)))
+(rule "DIFF100 escape budget 8 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/CSI2_D0_?' || A.NetName == '/MAGIE_interface/CSI_D0_?')")
+    (constraint diff_pair_uncoupled (max 8mm)))
+(rule "DIFF100 escape budget 9 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/CSI2_CLK_?' || A.NetName == '/MAGIE_interface/CSI2_D1_?')")
+    (constraint diff_pair_uncoupled (max 9mm)))
+(rule "DIFF100 escape budget 11 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/CSI_CLK_?')")
+    (constraint diff_pair_uncoupled (max 11mm)))
+(rule "DIFF100 escape budget 12 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/CSI_D1_?')")
+    (constraint diff_pair_uncoupled (max 12mm)))
+# HPA.10_CC: N carries 2.55 mm of skew compensation (13 x 0.24 mm bumps on B.Cu next to J14, review/scripts/
+# move_tuning.py) for the J14 pad-to-die difference (C30 660.2 ps vs C31 650.8 ps); the bumps read as uncoupled.
+(rule "DIFF100 escape budget HPA.10_CC skew bumps"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/MAGIE_interface/HPA.10_CC_?'")
+    (constraint diff_pair_uncoupled (max 11.5mm)))
+# JESD P/N skew compensation (review/scripts/skew_bumps.py, 2026-11-23): triangular bumps on the shorter line of
+# AFE0.CH_8_15 (N), HPA.07 (N), HPA.08 (P), HPA.12 (N), HPA.09 (P), HPA.11 (P); the bumps read as uncoupled.
+(rule "DIFF100 budget skew bumps 6 mm"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/MAGIE_interface/HPA.07_?'")
+    (constraint diff_pair_uncoupled (max 6mm)))
+(rule "DIFF100 budget skew bumps 8.5 mm"
+    (condition "A.hasNetclass('DIFF100') && (A.NetName == '/MAGIE_interface/HPA.08_?' || A.NetName == '/MAGIE_interface/HPA.12_?')")
+    (constraint diff_pair_uncoupled (max 8.5mm)))
+(rule "DIFF100 budget skew bumps 10.5 mm"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/F0.AFE0.CH_8_15?'")
+    (constraint diff_pair_uncoupled (max 10.5mm)))
+
+# ---- CSI-2 lane matching: equal delay from the camera connector to the K26 die within each connector.
+# Target of each CSI_xx net = connector target - delay of its HPA net (incl. J14 pad-to-die);
+# generated by review/scripts/dp_delay_targets.py. JESD lanes are aligned in the FPGA (jesd_lane_delays.csv).
+(rule "CSI match CSI_CLK_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI_CLK_N'")
+    (constraint length (min 209.1ps) (opt 211.1ps) (max 213.1ps)))
+(rule "CSI match CSI_CLK_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI_CLK_P'")
+    (constraint length (min 209.1ps) (opt 211.1ps) (max 213.1ps)))
+(rule "CSI match CSI_D0_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI_D0_N'")
+    (constraint length (min 209.8ps) (opt 211.8ps) (max 213.8ps)))
+(rule "CSI match CSI_D0_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI_D0_P'")
+    (constraint length (min 209.8ps) (opt 211.8ps) (max 213.8ps)))
+(rule "CSI match CSI_D1_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI_D1_N'")
+    (constraint length (min 178.8ps) (opt 180.8ps) (max 182.8ps)))
+(rule "CSI match CSI_D1_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI_D1_P'")
+    (constraint length (min 178.8ps) (opt 180.8ps) (max 182.8ps)))
+(rule "CSI match CSI2_CLK_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_CLK_N'")
+    (constraint length (min 156.6ps) (opt 158.6ps) (max 160.6ps)))
+(rule "CSI match CSI2_CLK_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_CLK_P'")
+    (constraint length (min 156.0ps) (opt 158.0ps) (max 160.0ps)))
+(rule "CSI match CSI2_D0_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_D0_N'")
+    (constraint length (min 186.3ps) (opt 188.3ps) (max 190.3ps)))
+(rule "CSI match CSI2_D0_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_D0_P'")
+    (constraint length (min 186.3ps) (opt 188.3ps) (max 190.3ps)))
+(rule "CSI match CSI2_D1_N"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_D1_N'")
+    (constraint length (min 173.6ps) (opt 175.6ps) (max 177.6ps)))
+(rule "CSI match CSI2_D1_P"
+    (condition "A.NetName == '/MAGIE_interface/CSI2_D1_P'")
+    (constraint length (min 173.6ps) (opt 175.6ps) (max 177.6ps)))
+
+# Skew bumps redone as 45-degree trapezoids (2026-11-23, review/scripts/skew_bumps.py); each pattern sits in a
+# DP_ESCAPE area so its flat tops use the relaxed pin-escape gap. Updated budgets for the pairs whose bumps grew:
+(rule "DIFF100 budget skew bumps AFE0.CH_0_7"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/F0.AFE0.CH_0_7?'")
+    (constraint diff_pair_uncoupled (max 4mm)))
+(rule "DIFF100 budget skew bumps HPA.11"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/MAGIE_interface/HPA.11_?'")
+    (constraint diff_pair_uncoupled (max 7mm)))
+(rule "DIFF100 budget skew bumps CSI2_D1"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/MAGIE_interface/CSI2_D1_?'")
+    (constraint diff_pair_uncoupled (max 9.5mm)))
+(rule "DIFF100 budget skew bumps AFE0.CH_8_15 trapezoids"
+    (condition "A.hasNetclass('DIFF100') && A.NetName == '/F0.AFE0.CH_8_15?'")
+    (constraint diff_pair_uncoupled (max 13.5mm)))

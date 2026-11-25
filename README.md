@@ -5,7 +5,7 @@ Hardware of **MAGIE** (Multichannel Acquisition Gigabit Interface Engine), a ret
 This repository contains the KiCad sources and documentation of the MAGIE boards:
 
 - the **baseboard**: an AMD Kria K26 carrier that connects high-density biosensor arrays to the FPGA fabric and streams their data over 10 Gbit/s SFP+ Ethernet;
-- the **ultrasound boards**: a 64-channel ultrasound pulser frontend and two boards for testing it.
+- the **ultrasound boards**: a 64-channel ultrasound pulser frontend, an interposer that connects two frontends to the baseboard, and two boards for testing the frontend.
 
 ![MAGIE baseboard with K26 SOM and biochip fan-out board](hw/baseboard/assets/system_free.webp)
 *MAGIE baseboard with the Kria K26 SOM and the fan-out board carrying the biochip.*
@@ -16,6 +16,7 @@ This repository contains the KiCad sources and documentation of the MAGIE boards
 |---|---|---|---|
 | [Baseboard](hw/baseboard/) | `hw/baseboard/` | V2.1 | Kria K26 carrier with SFP+, 1 GbE, biochip supplies, 16 bias outputs and a 240-pin biosensor connector |
 | [Pulser frontend](hw/pulser_frontend/) | `hw/pulser_frontend/` | 1.1 | 64-channel ±100 V ultrasound transmit frontend |
+| [Pulser interposer](hw/pulser_interposer/) | `hw/pulser_interposer/` | 0.1 | Adapter from the baseboard expansion connector to two pulser frontends |
 | [Frontend tester](hw/frontend_tester/) | `hw/frontend_tester/` | V1 | Adapter from the pulser frontend's PCIe x16 card edge to an FMC connector |
 | [Pulser interface tester](hw/pulser_interface_tester/) | `hw/pulser_interface_tester/` | V1 | Break-out of the 64 pulser channels to headers and SMA connectors |
 
@@ -28,6 +29,7 @@ Each board folder is a self-contained KiCad project with its own README, which c
 ├── hw/
 │   ├── baseboard/                 # MAGIE baseboard (Kria K26 carrier)
 │   ├── pulser_frontend/           # 64-channel ultrasound pulser frontend
+│   ├── pulser_interposer/         # baseboard to two pulser frontends
 │   ├── frontend_tester/           # frontend-to-FMC adapter
 │   └── pulser_interface_tester/   # pulser channel break-out
 ├── LICENSES/                      # license texts
