@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "7ef51956-9b7a-4983-ac9d-f0742c7f48ab")
 	(paper "A3")
 	(title_block
@@ -355,6 +355,7 @@
 					)
 				)
 			)
+			(symbol "g_art/ART-LOGO-ETH_silkscreen_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "#dzdb:g_cap/C-100n-0402"
@@ -1572,267 +1573,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "#dzdb:g_res/R-0-0402"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "0"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Res 0Ω 0.1W 0402 Thick Film jumper"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Resistance" "0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power" "0.1W"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "5%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPN" "667-ERJ-2GE0R00X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C17168"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "ERJ-2GE0R00X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Panasonic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "IPN" "R-0-0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Material" "Thick Film"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Comment" "lifecycle=Active; note=Zero-ohm jumper"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Resistor_SMD:R_0402_1005Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "g_res/R-0-0402_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "g_res/R-0-0402_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "#dzdb:g_res/R-100k-0402"
 			(pin_numbers
 				(hide yes)
@@ -2577,267 +2317,6 @@
 				)
 			)
 			(symbol "g_res/R-470-0402_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "#dzdb:g_res/R-4k7-0402"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "4.7k"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4701X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Res 4.7kΩ 0.1W 0402 Thick Film 1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power" "0.1W"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Resistance" "4.7k"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPN" "667-ERJ-2RKF4701X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C400631"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "ERJ-2RKF4701X"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Panasonic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "IPN" "R-4k7-0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Material" "Thick Film"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Comment" "lifecycle=Active; TCR=±100ppm/°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Resistor_SMD:R_0402_1005Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "g_res/R-4k7-0402_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "g_res/R-4k7-0402_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3928,315 +3407,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "#dzdb:s_clk/XTL-TXC-7C-25.000MCB-T"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Y"
-				(at -5.08 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "7C-25.000MCB-T"
-				(at 1.27 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
-				(at 17.78 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.txccrystal.com/images/pdf/7c.pdf"
-				(at -2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "25 MHz Standard Clock CMOS Oscillator 2.5V Enable/Disable 4-SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supply" "2.5V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Frequency" "25MHz"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "5x3.2mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPN" "717-7C-25.000MCB-T"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "7C-25.000MCB-T"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C17400100"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "TXC Corporation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Type" "XO"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "IPN" "XTL-TXC-7C-25.000MCB-T"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Comment" "lifecycle=Active; note=check stock;"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "CMOS SMD Crystal Clock Oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "s_clk/XTL-TXC-7C-25.000MCB-T_0_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
-						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "s_clk/XTL-TXC-7C-25.000MCB-T_1_1"
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "Vdd"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6660,6 +5830,7 @@
 					)
 				)
 			)
+			(symbol "s_mech/M-OMR-B3U-1000P_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "#dzdb:s_pwr/P-ANA-MAX6710Q"
@@ -6984,6 +6155,7 @@
 					)
 				)
 			)
+			(symbol "s_pwr/P-ANA-MAX6710Q_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "dz_mech:local_VDD"
@@ -7253,26 +6425,13 @@
 		)
 		(uuid "1046528a-9c23-4ec1-b5cd-7eaaf5803435")
 	)
-	(text "Oscillator 25 MHz"
-		(exclude_from_sim no)
-		(at 222.504 39.878 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "1d958297-d784-4d1e-8656-deafd1b9ecc6")
-	)
 	(text "Mechanical"
 		(exclude_from_sim no)
 		(at 25.4 226.06 0)
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -7285,7 +6444,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -7298,7 +6457,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -7311,7 +6470,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -7416,22 +6575,10 @@
 		(uuid "36bda5ba-3127-4e47-8976-00ef26ed77ea")
 	)
 	(junction
-		(at 215.9 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "392f18a5-57be-4a37-8632-461b1fda760b")
-	)
-	(junction
 		(at 349.25 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "402d8525-fe8c-4d57-943f-6a3c1d0052c6")
-	)
-	(junction
-		(at 215.9 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "41535413-fa11-4754-8626-3f700de9b79b")
 	)
 	(junction
 		(at 125.73 62.23)
@@ -7540,12 +6687,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca509f9e-5932-4062-b816-7ddde95d73f2")
-	)
-	(junction
-		(at 224.79 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cafd1417-eacc-4c53-aded-33aa2441a2ce")
 	)
 	(junction
 		(at 87.63 52.07)
@@ -7712,16 +6853,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 173.99) (xy 278.13 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "041e707e-92cc-4e81-8988-934f3873eba0")
-	)
-	(wire
-		(pts
 			(xy 384.81 168.91) (xy 394.97 168.91)
 		)
 		(stroke
@@ -7779,16 +6910,6 @@
 			(type default)
 		)
 		(uuid "0e204313-28d8-48cb-9723-df31432a592f")
-	)
-	(wire
-		(pts
-			(xy 218.44 156.21) (xy 231.14 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ece4e3e-0fe7-479e-82a8-1d1db211b417")
 	)
 	(wire
 		(pts
@@ -7879,16 +7000,6 @@
 			(type default)
 		)
 		(uuid "3285418f-f2f7-4a9b-8b98-0c4f06824291")
-	)
-	(wire
-		(pts
-			(xy 247.65 50.8) (xy 250.19 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32ab1a30-b971-4f85-8214-6497ee9c5cca")
 	)
 	(wire
 		(pts
@@ -8100,16 +7211,6 @@
 		)
 		(uuid "50fd9f6a-6f58-4cdb-a86b-9c3164f7a60e")
 	)
-	(bus
-		(pts
-			(xy 215.9 168.91) (xy 231.14 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5101c74f-2457-4045-be64-3d89cab006d0")
-	)
 	(wire
 		(pts
 			(xy 394.97 140.97) (xy 394.97 168.91)
@@ -8179,16 +7280,6 @@
 			(type default)
 		)
 		(uuid "5b803258-ab0d-449b-af32-23225291327c")
-	)
-	(wire
-		(pts
-			(xy 257.81 50.8) (xy 270.51 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6025ebf6-565a-4682-b56c-31c0a58c4693")
 	)
 	(wire
 		(pts
@@ -8262,16 +7353,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 208.28) (xy 231.14 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c3303de-42fa-44bc-aaaa-aa92c9b3728e")
-	)
-	(wire
-		(pts
 			(xy 102.87 154.94) (xy 162.56 154.94)
 		)
 		(stroke
@@ -8310,16 +7391,6 @@
 		)
 		(uuid "734f61bb-2ae6-4cc3-84f0-44fbd4e65ccb")
 	)
-	(bus
-		(pts
-			(xy 285.75 173.99) (xy 285.75 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73558a80-75c4-479c-846a-efb6e07ee6cc")
-	)
 	(wire
 		(pts
 			(xy 353.06 97.79) (xy 360.68 97.79)
@@ -8342,16 +7413,6 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 173.99) (xy 280.67 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "791640b6-0f5c-4599-9ac2-5c180ec41ce9")
-	)
-	(wire
-		(pts
 			(xy 336.55 182.88) (xy 349.25 182.88)
 		)
 		(stroke
@@ -8369,16 +7430,6 @@
 			(type default)
 		)
 		(uuid "7e2929d4-c824-4dab-8d61-a8f4230731ba")
-	)
-	(wire
-		(pts
-			(xy 224.79 50.8) (xy 232.41 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e6e0fee-9d00-4466-ac46-9a9f66988ecb")
 	)
 	(wire
 		(pts
@@ -8469,16 +7520,6 @@
 			(type default)
 		)
 		(uuid "902b41e4-7cfc-4d37-b8dd-45b4dec91d99")
-	)
-	(wire
-		(pts
-			(xy 273.05 173.99) (xy 273.05 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90a42a3f-90dd-47b9-9560-d9e41621d737")
 	)
 	(wire
 		(pts
@@ -8582,16 +7623,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 43.18) (xy 224.79 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1ddcde4-60f5-423b-b582-ed6387baa749")
-	)
-	(wire
-		(pts
 			(xy 177.8 41.91) (xy 180.34 41.91)
 		)
 		(stroke
@@ -8599,16 +7630,6 @@
 			(type default)
 		)
 		(uuid "a2c2994a-b39b-49c8-869d-a1f63362b668")
-	)
-	(wire
-		(pts
-			(xy 218.44 161.29) (xy 231.14 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a68cf680-2a88-4de2-a081-3b9301f62aec")
 	)
 	(wire
 		(pts
@@ -8772,16 +7793,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 173.99) (xy 270.51 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c772eaee-24bc-4bc2-a43a-7f2e4aeca5a1")
-	)
-	(wire
-		(pts
 			(xy 349.25 161.29) (xy 361.95 161.29)
 		)
 		(stroke
@@ -8829,16 +7840,6 @@
 			(type default)
 		)
 		(uuid "cdd083fc-a43d-49c9-a983-fc57fc1c3c10")
-	)
-	(wire
-		(pts
-			(xy 224.79 43.18) (xy 240.03 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfaa1daa-5ac7-4f64-9f1c-42b3a5c42fad")
 	)
 	(wire
 		(pts
@@ -8962,16 +7963,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 43.18) (xy 215.9 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3153ebc-c045-41f3-87a2-e3768b3dc948")
-	)
-	(wire
-		(pts
 			(xy 349.25 168.91) (xy 356.87 168.91)
 		)
 		(stroke
@@ -8999,16 +7990,6 @@
 			(type default)
 		)
 		(uuid "f6069bf9-2234-4036-9030-8b94d79acfef")
-	)
-	(wire
-		(pts
-			(xy 218.44 158.75) (xy 231.14 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6426094-72d3-4a49-ac7a-00d1de08430a")
 	)
 	(wire
 		(pts
@@ -9059,16 +8040,6 @@
 			(justify left bottom)
 		)
 		(uuid "04cf0f74-35b9-45d5-a369-37b41754af8e")
-	)
-	(label "BIO_OSC.25M"
-		(at 270.51 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0affea35-1788-4fdf-9be1-4b628421a4d9")
 	)
 	(label "RST_BTN"
 		(at 110.49 132.08 0)
@@ -9220,16 +8191,6 @@
 		)
 		(uuid "658b3040-361c-4451-8273-a748d51895d7")
 	)
-	(label "PL_2V5"
-		(at 218.44 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a8f7875-5cde-4d6b-aefc-b88e98fd7717")
-	)
 	(label "RST_BTN"
 		(at 96.52 52.07 180)
 		(effects
@@ -9319,16 +8280,6 @@
 			(justify left bottom)
 		)
 		(uuid "a56d5cf2-2065-467a-bbfa-3cc1e06ec08e")
-	)
-	(label "BIO_OSC.25M"
-		(at 217.17 208.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a79f3e5e-87ad-4596-b490-6ce887f7ea5d")
 	)
 	(label "HDIO_3V3_FAN"
 		(at 104.14 54.61 0)
@@ -9450,26 +8401,6 @@
 		)
 		(uuid "e194a1c4-3c00-4a83-9443-8fbc88c01711")
 	)
-	(label "PL_2V5"
-		(at 207.01 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e923260a-0d92-4c17-bae4-4d8f8d2c844d")
-	)
-	(label "PL_3V3"
-		(at 218.44 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ed942f1b-d60f-41eb-a4ec-de153168810c")
-	)
 	(label "B_LED{LED_sig}"
 		(at 320.04 63.5 0)
 		(effects
@@ -9479,16 +8410,6 @@
 			(justify left bottom)
 		)
 		(uuid "ede9c8d0-c14b-45b9-b248-fe58c3ab8cc4")
-	)
-	(label "PL_1V8"
-		(at 218.44 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef365aca-4200-45e8-a9b8-56327d25ad54")
 	)
 	(label "5V0_IN"
 		(at 81.28 41.91 0)
@@ -16662,253 +15583,6 @@
 		)
 	)
 	(symbol
-		(lib_id "#dzdb:g_cap/C-100n-0402")
-		(at 215.9 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7c1f0544-d8a1-4154-9437-b9fd5f429cee")
-		(property "Reference" "C165"
-			(at 216.916 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 216.916 49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 216.8652 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61A104KA01D"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Cap 100nF 50V 0402 X5R ±10%"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IPN" "C-100n-0402"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM155R61H104KE19"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "100nF"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 218.44 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Material" "X5R"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "Mouser"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SPN" "81-GRM155R61H104KE9D"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C105882"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "lifecycle=Active"
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SNAPEDA_PN" ""
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 215.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbb1c927-40c2-46f0-a516-1cd094592936")
-		)
-		(pin "2"
-			(uuid "736182e6-5e39-4c6c-a01a-51502feaf76f")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "C165")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "#dzdb:g_res/R-470-0402")
 		(at 370.84 234.95 90)
 		(unit 1)
@@ -18263,84 +16937,6 @@
 			(project "MAGIE_baseboard"
 				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
 					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 215.9 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b0955d2-cb87-450d-b0e8-e9b10eeafbcf")
-		(property "Reference" "#PWR0394"
-			(at 215.9 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.9 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "43711a2a-976f-4260-9803-b0a88bc2a91b")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "#PWR0394")
 					(unit 1)
 				)
 			)
@@ -20705,300 +19301,6 @@
 		)
 	)
 	(symbol
-		(lib_id "#dzdb:s_clk/XTL-TXC-7C-25.000MCB-T")
-		(at 240.03 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bc147735-683c-4078-9504-01eeaaae1559")
-		(property "Reference" "Y5"
-			(at 247.396 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7C-25.000MCB-T"
-			(at 255.27 46.9198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
-			(at 257.81 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.txccrystal.com/images/pdf/7c.pdf"
-			(at 237.49 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25 MHz Standard Clock CMOS Oscillator 2.5V Enable/Disable 4-SMD"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IPN" "XTL-TXC-7C-25.000MCB-T"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "7C-25.000MCB-T"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TXC Corporation"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Symbol" "Oscillator:TXC-7C"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "XO"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "Mouser"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SPN" "717-7C-25.000MCB-T"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17400100"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "lifecycle=Active; note=check stock;"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supply" "2.5V"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Frequency" "25MHz"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "5x3.2mm"
-			(at 240.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d0b1e106-4418-457c-871b-948f00546264")
-		)
-		(pin "3"
-			(uuid "916da840-9286-41a1-adb1-f1dc3f160bca")
-		)
-		(pin "1"
-			(uuid "d242627e-f8d2-4ec6-ba08-ae8b4c73d17e")
-		)
-		(pin "4"
-			(uuid "56bbb531-2e9c-4e21-a30e-c652a82d8b40")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "Y5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 240.03 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd099604-da0a-4baa-b70c-6fde24a775b8")
-		(property "Reference" "#PWR0401"
-			(at 240.03 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 240.03 62.484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "514fc9fc-4d15-4a25-b090-5750dbc95e81")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "#PWR0401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "#dzdb:g_res/R-820-0402")
 		(at 374.65 76.2 90)
 		(unit 1)
@@ -21338,251 +19640,6 @@
 			(project "MAGIE_baseboard"
 				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
 					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "#dzdb:g_res/R-0-0402")
-		(at 254 50.8 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c282abd1-c80b-447b-bacd-d7b9f7bf07d3")
-		(property "Reference" "R171"
-			(at 258.318 53.086 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 254 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 254 49.022 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Res 0Ω 0.1W 0402 Thick Film jumper"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IPN" "R-0-0402"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ERJ-2GE0R00X"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Panasonic"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "0"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Material" "Thick Film"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "5%"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "Mouser"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SPN" "667-ERJ-2GE0R00X"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17168"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "lifecycle=Active; note=Zero-ohm jumper"
-			(at 254 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 254 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 254 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SNAPEDA_PN" ""
-			(at 254 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 254 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0434f34-5218-4201-b8e9-56a73e53c8b6")
-		)
-		(pin "2"
-			(uuid "b60a6481-850d-4b8a-b3a1-74a483506499")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "R171")
 					(unit 1)
 				)
 			)
@@ -22257,253 +20314,6 @@
 			(project "MAGIE_baseboard"
 				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "#dzdb:g_res/R-4k7-0402")
-		(at 224.79 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c97df325-6201-46fa-b432-832a0ec16b98")
-		(property "Reference" "R170"
-			(at 227.33 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 227.33 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 223.012 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4701X"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Res 4.7kΩ 0.1W 0402 Thick Film 1%"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IPN" "R-4k7-0402"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ERJ-2RKF4701X"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Panasonic"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "4.7k"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Material" "Thick Film"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "Mouser"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SPN" "667-ERJ-2RKF4701X"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C400631"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "lifecycle=Active; TCR=±100ppm/°C"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SNAPEDA_PN" ""
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "37c96bac-988b-4826-8924-b7f7bb50b121")
-		)
-		(pin "2"
-			(uuid "287da882-3589-41a7-b696-5234ceb0c505")
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(reference "R170")
 					(unit 1)
 				)
 			)
@@ -25017,7 +22827,7 @@
 			(effects
 				(font
 					(size 1.778 1.778)
-					(thickness 0.254)
+					(thickness 0.1588)
 					(bold yes)
 				)
 				(justify left bottom)
@@ -25034,46 +22844,6 @@
 				(justify left top)
 			)
 		)
-		(pin "AVDD1_1V1" input
-			(at 278.13 180.34 90)
-			(uuid "b950d22b-8953-4915-85e4-18dea7406941")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AVDD2_1V5-2V5" input
-			(at 280.67 180.34 90)
-			(uuid "8f08b14c-5ba5-482f-bb3a-afc8be1d8149")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DVDD1_1V15" input
-			(at 270.51 180.34 90)
-			(uuid "9553929b-ee2d-49a0-9718-7b0bced47025")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DVDD2_2V5" input
-			(at 273.05 180.34 90)
-			(uuid "b260d8dd-ca02-4871-b2cb-decbb3ef33e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "PL_3V3" input
 			(at 231.14 187.96 180)
 			(uuid "a06f33ac-11b9-4ac6-aaca-81d7a7b37061")
@@ -25082,16 +22852,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "BIO_VB_IN_[1..13]" input
-			(at 285.75 180.34 90)
-			(uuid "33d78e46-7559-4772-b2dd-673acd47b541")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "5V0_IN" input
@@ -25164,16 +22924,6 @@
 				(justify left)
 			)
 		)
-		(pin "BIO_OSC.25M" input
-			(at 231.14 208.28 180)
-			(uuid "be3d19f8-0aab-49b4-833a-e788e882ff90")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "PL_1V8" input
 			(at 231.14 190.5 180)
 			(uuid "14252ce1-e5f5-4773-809a-38b603e10b35")
@@ -25188,143 +22938,6 @@
 			(project "MAGIE_baseboard"
 				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
 					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 231.14 152.4)
-		(size 59.69 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.381)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "257a86fc-2873-49f3-8c58-82102ac49cad")
-		(property "Sheetname" "Biochip Power and Bias"
-			(at 231.14 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.778)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "hw/bio_pwr.kicad_sch"
-			(at 231.14 174.498 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "AVDD1_1V1" output
-			(at 278.13 173.99 270)
-			(uuid "95efa4f4-6a8e-4f1d-8a76-ef2e9ea9f013")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AVDD2_1V5-2V5" output
-			(at 280.67 173.99 270)
-			(uuid "bbffbca2-36af-4c8f-9c9c-2e3a325fae7f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DVDD1_1V15" output
-			(at 270.51 173.99 270)
-			(uuid "8ac5e2e9-5bbc-4b04-bb66-bc91d78bd131")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DVDD2_2V5" output
-			(at 273.05 173.99 270)
-			(uuid "ed550485-de02-49e5-95f4-d7a8b64470d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PL_2V5" input
-			(at 231.14 158.75 180)
-			(uuid "834d682c-563b-4eb5-b8ad-0a8f10753052")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PL_3V3" input
-			(at 231.14 156.21 180)
-			(uuid "44dfe032-f926-4e07-890b-1c73253f9b58")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BIO_VB_[1..13]" output
-			(at 285.75 173.99 270)
-			(uuid "38de60f5-caa1-4c01-8ef0-2bae35cdb2a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "B_POT{Poti_sig}" input
-			(at 231.14 168.91 180)
-			(uuid "c4da4e22-1cfa-41f5-b6a8-66aca75af1a4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PL_1V8" input
-			(at 231.14 161.29 180)
-			(uuid "edf2a4b0-3741-4904-8a5f-fd0e8e99337f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "MAGIE_baseboard"
-				(path "/7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
-					(page "5")
 				)
 			)
 		)
@@ -25352,7 +22965,7 @@
 			(effects
 				(font
 					(size 1.778 1.778)
-					(thickness 0.254)
+					(thickness 0.1588)
 					(bold yes)
 				)
 				(justify left bottom)
@@ -25539,7 +23152,7 @@
 			(effects
 				(font
 					(size 1.778 1.778)
-					(thickness 0.254)
+					(thickness 0.1588)
 					(bold yes)
 				)
 				(justify left bottom)
@@ -25827,7 +23440,7 @@
 			(effects
 				(font
 					(size 1.778 1.778)
-					(thickness 0.254)
+					(thickness 0.1588)
 					(bold yes)
 				)
 				(justify left bottom)
@@ -26483,7 +24096,7 @@
 				gwRKK7MDAQYbgsbfTz5a2yYUPOKBoORI/SfpeiIyeorv/TbuNPR7IUwxQAAr8X9naXJ7zjYX2P3I
 				KyryY3MOBIIek4W1eoLQYrYn4nM1nXxl/ko9qUyTuOY3uZd3rZsYGDTUBzuJY1q0JXOPTuOKGvYB|
 			)
-			(checksum "861A6BB1C5B08191FC3151E5D09523CA")
+			(checksum "5AD88A3BB9830F5383BB2CABF1BD1641")
 		)
 	)
 )

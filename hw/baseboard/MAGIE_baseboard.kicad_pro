@@ -273,14 +273,29 @@
       ],
       "zones_allow_external_fillets": false
     },
+    "idf_export": {
+      "calculate_height_from_models": true,
+      "include_dnp": true,
+      "include_unspecified": true,
+      "origin_mode": 2,
+      "part_number_field": "Value",
+      "units": 0,
+      "user_origin_x": 0.0,
+      "user_origin_y": 0.0
+    },
     "ipc2581": {
       "bom_rev": "",
+      "custom_sections": false,
       "dist": "",
       "distpn": "",
       "internal_id": "",
       "mfg": "",
+      "mode": "",
       "mpn": "",
-      "sch_revision": "2.1"
+      "net_names": "",
+      "ref_des": "",
+      "sch_revision": "2.1",
+      "sections": ""
     },
     "layer_pairs": [
       {
@@ -317,21 +332,117 @@
   },
   "erc": {
     "erc_exclusions": [
-      [
-        "lib_symbol_mismatch|1003300|977900|e63c8682-4626-439f-bdde-68a1ad85e635|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "pin_to_pin|609600|533400|97b2fd82-5283-4768-a993-37ba005be50c|8d4a9fa4-856f-4eb1-9261-b02828069527|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/98dd1c74-58a4-4b62-8655-32a13705e155|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/98dd1c74-58a4-4b62-8655-32a13705e155|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/512aac74-836d-478a-aa9c-0dac949a370e",
-        ""
-      ],
-      [
-        "pin_to_pin|609600|558800|eb9e653f-e4b9-4cde-a5d5-88e72d2c7c34|8d4a9fa4-856f-4eb1-9261-b02828069527|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/98dd1c74-58a4-4b62-8655-32a13705e155|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/98dd1c74-58a4-4b62-8655-32a13705e155|/7ef51956-9b7a-4983-ac9d-f0742c7f48ab/512aac74-836d-478a-aa9c-0dac949a370e",
-        ""
-      ]
+      {
+        "marker": {
+          "error_type": "ERCET_LIB_SYMBOL_MISMATCH",
+          "items": [
+            {
+              "value": "e63c8682-4626-439f-bdde-68a1ad85e635"
+            }
+          ],
+          "position": {
+            "x_nm": "100330000",
+            "y_nm": "97790000"
+          }
+        }
+      },
+      {
+        "marker": {
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "512aac74-836d-478a-aa9c-0dac949a370e"
+              }
+            ]
+          },
+          "error_type": "ERCET_PIN_TO_PIN_WARNING",
+          "items": [
+            {
+              "value": "eb9e653f-e4b9-4cde-a5d5-88e72d2c7c34"
+            },
+            {
+              "value": "8d4a9fa4-856f-4eb1-9261-b02828069527"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "98dd1c74-58a4-4b62-8655-32a13705e155"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "60960000",
+            "y_nm": "55880000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "98dd1c74-58a4-4b62-8655-32a13705e155"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "512aac74-836d-478a-aa9c-0dac949a370e"
+              }
+            ]
+          },
+          "error_type": "ERCET_PIN_TO_PIN_WARNING",
+          "items": [
+            {
+              "value": "97b2fd82-5283-4768-a993-37ba005be50c"
+            },
+            {
+              "value": "8d4a9fa4-856f-4eb1-9261-b02828069527"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "98dd1c74-58a4-4b62-8655-32a13705e155"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "60960000",
+            "y_nm": "53340000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "7ef51956-9b7a-4983-ac9d-f0742c7f48ab"
+              },
+              {
+                "value": "98dd1c74-58a4-4b62-8655-32a13705e155"
+              }
+            ]
+          }
+        }
+      }
     ],
     "meta": {
-      "version": 0
+      "version": 1
     },
     "pin_map": [
       [
@@ -512,6 +623,9 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
+      "duplicate_sheet_suffix": "error",
+      "empty_label_name": "error",
+      "empty_power_value": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
@@ -524,6 +638,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
+      "lib_part_not_released": "warning",
       "lib_symbol_issues": "warning",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
@@ -534,11 +649,17 @@
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
+      "pin_map_bad_pad": "error",
+      "pin_map_duplicate_pad": "error",
+      "pin_map_stale_pin": "warning",
+      "pin_map_unmapped_pin": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
+      "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -550,10 +671,14 @@
       "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
-      "wire_dangling": "error"
+      "variant_symbol_incompatible": "warning",
+      "variant_symbol_invalid": "error",
+      "wire_dangling": "error",
+      "wired_implicit_power": "warning"
     }
   },
   "libraries": {
+    "pinned_design_block_libs": [],
     "pinned_footprint_libs": [],
     "pinned_symbol_libs": [
       "QSH-120-01-X-D-A",
@@ -562,7 +687,7 @@
   },
   "meta": {
     "filename": "MAGIE_baseboard.kicad_pro",
-    "version": 3
+    "version": 4
   },
   "net_settings": {
     "classes": [
@@ -629,7 +754,9 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_chain_classes": {},
+    "net_chain_netclasses": {},
+    "net_colors": {},
     "netclass_assignments": {
       "/FPGA Connectors/B_SFP.RD_C2M_N": [
         "SFP"
@@ -677,6 +804,9 @@
     "netclass_patterns": []
   },
   "pcbnew": {
+    "find_by_properties": {
+      "recent_queries": []
+    },
     "last_paths": {
       "gencad": "",
       "idf": "",
@@ -693,13 +823,16 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
+      "increment_pasted_suffix": true,
       "method": 0,
+      "reused_sheet_suffixes": false,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
+      "include_byte_order_mark": false,
       "keep_line_breaks": false,
       "keep_tabs": false,
       "name": "CSV",
@@ -1090,6 +1223,7 @@
           "show": false
         }
       ],
+      "filter_scope": "reference",
       "filter_string": "PCA961",
       "group_symbols": true,
       "include_excluded_from_bom": true,
@@ -1365,6 +1499,20 @@
         "HotPlug"
       ]
     },
+    "compare_symbols": {
+      "dnp_flags": false,
+      "exclude_from_board_flags": true,
+      "exclude_from_bom_flags": false,
+      "exclude_from_position_file_flags": true,
+      "extra_fields": false,
+      "field_positions": false,
+      "field_styles": false,
+      "field_texts": true,
+      "field_visibilities": false,
+      "missing_fields": true,
+      "pin_alt_function_definitions": true,
+      "pin_name_number_visibilities": false
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -1386,6 +1534,7 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
+      "show_dnp_markers": true,
       "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
@@ -1394,7 +1543,16 @@
       "version": 1
     },
     "net_format_name": "",
-    "page_layout_descr_file": "kicad-embed://ETH_template_V9_99.kicad_wks",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "options": {},
+      "workbook_filename": ""
+    },
+    "page_layout_descr_file": "",
     "plot_directory": "pdf_exports/",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -1434,10 +1592,6 @@
       "Power Supplies"
     ],
     [
-      "257a86fc-2873-49f3-8c58-82102ac49cad",
-      "Biochip Power and Bias"
-    ],
-    [
       "0265d0b8-6c9e-4124-864a-e26566c7f796",
       "Biochip Fanout Connector"
     ]
@@ -1451,11 +1605,12 @@
   },
   "tuning_profiles": {
     "meta": {
-      "version": 0
+      "version": 2
     },
     "tuning_profiles_impedance_geometric": [
       {
         "enable_time_domain_tuning": true,
+        "frequency": 1000000000.0,
         "layer_entries": [
           {
             "bottom_reference_layer": "In1.Cu",
@@ -1498,6 +1653,8 @@
             "width": 0
           }
         ],
+        "model_solder_mask": false,
+        "net_chain_bridge_prop_delay": 0,
         "profile_name": "DIFF_PAIR",
         "target_impedance": 100.0,
         "type": 1,
@@ -1506,6 +1663,7 @@
       },
       {
         "enable_time_domain_tuning": true,
+        "frequency": 1000000000.0,
         "layer_entries": [
           {
             "bottom_reference_layer": "In1.Cu",
@@ -1532,6 +1690,8 @@
             "width": 170000
           }
         ],
+        "model_solder_mask": false,
+        "net_chain_bridge_prop_delay": 0,
         "profile_name": "50OHM",
         "target_impedance": 50.0,
         "type": 0,
@@ -1539,5 +1699,11 @@
         "via_prop_delay": 0
       }
     ]
+  },
+  "workspace": {
+    "backend": "",
+    "binding": "",
+    "library_sources": [],
+    "workspace_id": ""
   }
 }

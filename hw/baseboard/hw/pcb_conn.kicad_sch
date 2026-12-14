@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "8993415d-624c-434c-afbe-ecb9addf4a22")
 	(paper "A3")
 	(title_block
@@ -4981,6 +4981,7 @@
 					)
 				)
 			)
+			(symbol "s_bom/BOM-MOL-747548101_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "#dzdb:s_cap/C-MUR-GRM1555C1H6R8BA01"
@@ -6484,6 +6485,7 @@
 					)
 				)
 			)
+			(symbol "s_comm/COMM-FTDI-FT234XD_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "#dzdb:s_comm/COMM-NXP-NVT4858HKZ"
@@ -15510,6 +15512,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "s_con/CON-MOL-744410001_1"
@@ -16087,7 +16090,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -16100,7 +16103,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -16113,7 +16116,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -16136,7 +16139,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -16149,7 +16152,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 		)
@@ -16161,7 +16164,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -16184,7 +16187,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -20968,7 +20971,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -20987,7 +20990,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21006,7 +21009,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21025,7 +21028,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21044,7 +21047,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21117,7 +21120,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21190,7 +21193,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21263,7 +21266,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21336,7 +21339,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21409,7 +21412,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21482,7 +21485,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)
@@ -21555,7 +21558,7 @@
 				(effects
 					(font
 						(size 0.762 0.762)
-						(thickness 0.1524)
+						(thickness 0.0953)
 						(bold yes)
 					)
 					(justify left top)

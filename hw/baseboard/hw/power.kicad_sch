@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "68be700b-fe03-4852-ab73-e0461eff8172")
 	(paper "A3")
 	(title_block
@@ -11195,6 +11195,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -11204,7 +11205,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11217,7 +11218,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11230,7 +11231,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11243,7 +11244,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11256,7 +11257,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11269,7 +11270,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -11667,6 +11668,12 @@
 		(uuid "92890276-ea65-4a4d-82e9-cbc0bbff3171")
 	)
 	(junction
+		(at 226.06 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95b006d5-b14c-5268-90c9-4f4a3be4a3c2")
+	)
+	(junction
 		(at 152.4 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11731,6 +11738,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b474098c-798d-4d4e-9d8b-9fdbe31bf04f")
+	)
+	(junction
+		(at 63.5 247.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b821afa6-a0fc-5de0-a203-d74afc8228ba")
 	)
 	(junction
 		(at 100.33 58.42)

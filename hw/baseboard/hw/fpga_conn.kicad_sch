@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "03a2dd5a-172a-4afd-ac98-832a2fd4c6cf")
 	(paper "A3")
 	(title_block
@@ -11535,6 +11535,7 @@
 					)
 				)
 			)
+			(symbol "s_mech/M-OMR-B3U-1000P_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "#dzdb:s_mech/M-WUR-416131160804"
@@ -12313,7 +12314,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12326,7 +12327,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12339,7 +12340,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12352,7 +12353,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12365,7 +12366,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12378,7 +12379,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12411,7 +12412,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 		)
@@ -12423,7 +12424,7 @@
 		(effects
 			(font
 				(size 2.54 2.54)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12436,7 +12437,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
@@ -12449,7 +12450,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.508)
+				(thickness 0.3175)
 				(bold yes)
 			)
 			(justify left)
