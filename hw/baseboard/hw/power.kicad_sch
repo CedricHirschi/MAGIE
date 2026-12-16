@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20261130)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "68be700b-fe03-4852-ab73-e0461eff8172")
 	(paper "A3")
 	(title_block
@@ -11195,7 +11195,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -14988,7 +14987,7 @@
 		(uuid "69644396-3dc9-4cc3-8baa-3bf60cac304f")
 	)
 	(hierarchical_label "5V0_IN"
-		(shape input)
+		(shape output)
 		(at 88.9 22.86 0)
 		(effects
 			(font

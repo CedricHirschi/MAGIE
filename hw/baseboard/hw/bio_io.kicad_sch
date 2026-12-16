@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20261130)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "8698f01d-4f0a-434b-aa9e-dae9c74a6c86")
 	(paper "A3")
 	(title_block
@@ -5669,6 +5669,94 @@
 			(justify left)
 		)
 		(uuid "a96c2e83-997e-446e-bcc9-0c824e8d0b35")
+	)
+	(text_box "Rename"
+		(exclude_from_sim no)
+		(at 170.18 13.97 0)
+		(size 52.07 7.62)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 221 133 0 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2c4962af-5685-4e00-9af5-05fce1e93914")
+	)
+	(text_box "Add voltage rails\nHow does it look with these adjustable voltages?"
+		(exclude_from_sim no)
+		(at 257.81 150.2171 0)
+		(size 52.07 5.9929)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 221 133 0 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6a27cb8b-b638-4bc4-91e9-98f02321414e")
+	)
+	(text_box "Replace with PMOD standard connectors"
+		(exclude_from_sim no)
+		(at 17.78 166.37 0)
+		(size 76.2 8.89)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 221 133 0 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "83858be9-8296-44c8-83b7-2ef61f65ffd7")
+	)
+	(text_box "Connect these here\nOnly connect completely unused?"
+		(exclude_from_sim no)
+		(at 335.28 17.78 0)
+		(size 35.56 5.9929)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 221 133 0 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e4a55d07-c576-4af0-ac08-a74872d4280c")
 	)
 	(junction
 		(at 307.34 67.31)
