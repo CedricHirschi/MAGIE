@@ -46,14 +46,22 @@ Results reported in the MAGIE master's thesis (Frey, 2026):
 | B.Cu | Signal / components | 35 µm | – |
 
 
+### Power tree
+
+The diagram follows the [current KiCad schematic](MAGIE_baseboard.kicad_sch) with the indicated J10 and J11 pin pairs bridged. The [PCB layout](MAGIE_baseboard.kicad_pcb) still contains the biochip regulator and bias circuitry described below.
+
+![Power tree from the barrel jack and USB-C input to the SOM, I/O banks and peripherals](assets/power-tree.svg)
+
+[PDF](assets/power-tree.pdf) · [Typst source](assets/power-tree.typ). After installing [rtl-drawer](https://github.com/phsauter/rtl-drawer), regenerate the figure from this directory with `/path/to/rtl-drawer/bin/rtlfig assets/power-tree.typ`.
+
 ### Functional blocks
 
 **Power distribution.** The 12 V input feeds a MAX20008 buck converter that generates the 5 V rails for the SOM and the peripherals. MPM3632C step-down modules supply:
 
-- the processing-system (PS) I/O domain: 3.3 V and 1.8 V;
-- the programmable-logic (PL) I/O banks and peripherals: 3.3 V, 2.5 V, 1.8 V and 1.2 V.
+- the processing-system (PS) peripherals at 3.3 V and 1.8 V;
+- the programmable-logic (PL) I/O banks and peripherals at 3.3 V, 2.5 V and 1.2 V.
 
-An INA3221 monitors currents and voltages over I2C, and a MAX6710 supervisor monitors the supply rails. The PS and PL domains are enabled either by the SOM or by applying 1.8 V to the corresponding enable pads.
+PL 1.8 V is fed from PS 1.8 V through ferrite bead FB6. An INA3221 monitors currents and voltages over I2C, and a MAX6710 supervisor monitors the power-good signals. The PS and PL buck converters are enabled either by the SOM or by applying 1.8 V to the corresponding enable pads.
 
 **Biochip supplies.** Low-noise TPS7A94 LDOs generate four biochip rails:
 
@@ -120,7 +128,6 @@ baseboard/
 │   ├── fpga_conn.kicad_sch     # K26 SOM connectors, boot mode, JTAG, reference clocks
 │   ├── pcb_conn.kicad_sch      # SFP+, 1 GbE PHY + RJ45, USB-UART, microSD
 │   ├── power.kicad_sch         # 12 V input, power switch, SOM/PS/PL supplies, monitoring
-│   ├── bio_pwr.kicad_sch       # biochip supplies and bias generation
 │   ├── bio_io.kicad_sch        # biosensor fan-out connector, analog buffers, I/O headers
 │   ├── jobset.kicad_jobset     # manufacturing-output jobs
 │   └── 3d_vendor/              # vendor 3D models (download locally, not tracked)
