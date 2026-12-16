@@ -171,43 +171,9 @@
           "width": 0.16
         }
       ],
-      "drc_exclusions": [
-        {
-          "marker": {
-            "error_type": "DRCET_SILK_CLEARANCE",
-            "items": [
-              {
-                "value": "09a522bd-384c-443f-bd86-9bc94ad498c1"
-              },
-              {
-                "value": "f9a98c8a-150a-4e78-8a3e-f11dab979b01"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "100905000",
-              "y_nm": "55100000"
-            }
-          }
-        },
-        {
-          "marker": {
-            "error_type": "DRCET_NONMIRRORED_TEXT_ON_BACK_LAYER",
-            "items": [
-              {
-                "value": "72054620-e373-4a8c-9464-25e853d7d686"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "96500000",
-              "y_nm": "113600000"
-            }
-          }
-        }
-      ],
+      "drc_exclusions": [],
       "meta": {
-        "version": 4
+        "version": 2
       },
       "rule_severities": {
         "annular_width": "error",
@@ -278,6 +244,7 @@
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -309,6 +276,7 @@
         "min_silk_clearance": 0.0,
         "min_silk_line_width": 0.08,
         "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.12,
         "min_via_annular_width": 0.1,
