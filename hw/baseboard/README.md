@@ -46,6 +46,14 @@ Results reported in the MAGIE master's thesis (Frey, 2026):
 | B.Cu | Signal / components | 35 µm | – |
 
 
+### System diagram
+
+The diagram shows the current schematic around the Kria K26 SOM, including sensor I/O, Ethernet, storage, console, clocks, and carrier controls.
+
+![MAGIE system diagram centered on the Kria K26 system-on-module](assets/system-diagram.svg)
+
+[PDF](assets/system-diagram.pdf) · [Typst source](assets/system-diagram.typ). Regenerate with `/path/to/rtl-drawer/bin/rtlfig assets/system-diagram.typ`.
+
 ### Power tree
 
 The diagram follows the [current KiCad schematic](MAGIE_baseboard.kicad_sch) with the indicated J10 and J11 pin pairs bridged. The [PCB layout](MAGIE_baseboard.kicad_pcb) still contains the biochip regulator and bias circuitry described below.
